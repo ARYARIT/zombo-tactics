@@ -1,1 +1,9 @@
-
+{
+  "required": true,
+  "package": "com.example.zombietactics.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["ZombieSunMixin", "ZombieWaterMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
