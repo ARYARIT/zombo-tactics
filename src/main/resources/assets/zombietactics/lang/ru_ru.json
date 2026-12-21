@@ -1,0 +1,12 @@
+{
+  "entity.zombietactics.archer_zombie": "Зомби-лучник",
+  "item.zombietactics.archer_zombie_spawn_egg": "Яйцо призыва: зомби-лучник",
+  "entity.zombietactics.bomber_zombie": "Зомби-подрывник",
+  "item.zombietactics.bomber_zombie_spawn_egg": "Яйцо призыва: зомби-подрывник",
+  "entity.zombietactics.suicide_zombie": "Зомби-смертник",
+  "item.zombietactics.suicide_zombie_spawn_egg": "Яйцо призыва: зомби-смертник",
+  "entity.zombietactics.climber_zombie": "Зомби-скалолаз",
+  "item.zombietactics.climber_zombie_spawn_egg": "Яйцо призыва: зомби-скалолаз",
+  "entity.zombietactics.tactical_zombie": "Тактический зомби",
+  "item.zombietactics.tactical_zombie_spawn_egg": "Яйцо призыва: тактический зомби"
+}

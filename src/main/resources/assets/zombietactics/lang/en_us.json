@@ -1,0 +1,12 @@
+{
+  "entity.zombietactics.archer_zombie": "Archer Zombie",
+  "item.zombietactics.archer_zombie_spawn_egg": "Archer Zombie Spawn Egg",
+  "entity.zombietactics.bomber_zombie": "Bomber Zombie",
+  "item.zombietactics.bomber_zombie_spawn_egg": "Bomber Zombie Spawn Egg",
+  "entity.zombietactics.suicide_zombie": "Suicide Zombie",
+  "item.zombietactics.suicide_zombie_spawn_egg": "Suicide Zombie Spawn Egg",
+  "entity.zombietactics.climber_zombie": "Climber Zombie",
+  "item.zombietactics.climber_zombie_spawn_egg": "Climber Zombie Spawn Egg",
+  "entity.zombietactics.tactical_zombie": "Tactical Zombie",
+  "item.zombietactics.tactical_zombie_spawn_egg": "Tactical Zombie Spawn Egg"
+}
