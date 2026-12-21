@@ -1,0 +1,1058 @@
+{
+  "zombie": {
+    "sounds": [
+      {
+        "name": "zombietactics:zombie_1",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_2",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_3",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_4",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "zombie_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:zombie_1_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_2_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_3_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_4_far",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "zombie_distant": {
+    "sounds": [
+      {
+        "name": "zombietactics:zombie_1_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_2_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_3_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_4_distant",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "zombie_muffled": {
+    "sounds": [
+      {
+        "name": "zombietactics:zombie_1_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_2_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_3_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_4_muffled",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "zombie_cave": {
+    "sounds": [
+      {
+        "name": "zombietactics:zombie_1_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_2_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_3_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_4_cave",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "zombie_cave_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:zombie_1_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_2_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_3_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:zombie_4_cave_far",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "archer": {
+    "sounds": [
+      {
+        "name": "zombietactics:archer_1",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_2",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_3",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_4",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "archer_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:archer_1_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_2_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_3_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_4_far",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "archer_distant": {
+    "sounds": [
+      {
+        "name": "zombietactics:archer_1_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_2_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_3_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_4_distant",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "archer_muffled": {
+    "sounds": [
+      {
+        "name": "zombietactics:archer_1_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_2_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_3_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_4_muffled",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "archer_cave": {
+    "sounds": [
+      {
+        "name": "zombietactics:archer_1_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_2_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_3_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_4_cave",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "archer_cave_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:archer_1_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_2_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_3_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:archer_4_cave_far",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "bomber": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_1",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_2",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_3",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_4",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "bomber_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_1_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_2_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_3_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_4_far",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "bomber_distant": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_1_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_2_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_3_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_4_distant",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "bomber_muffled": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_1_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_2_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_3_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_4_muffled",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "bomber_cave": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_1_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_2_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_3_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_4_cave",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "bomber_cave_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_1_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_2_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_3_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:bomber_4_cave_far",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "climber": {
+    "sounds": [
+      {
+        "name": "zombietactics:climber_1",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_2",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_3",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_4",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "climber_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:climber_1_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_2_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_3_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_4_far",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "climber_distant": {
+    "sounds": [
+      {
+        "name": "zombietactics:climber_1_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_2_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_3_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_4_distant",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "climber_muffled": {
+    "sounds": [
+      {
+        "name": "zombietactics:climber_1_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_2_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_3_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_4_muffled",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "climber_cave": {
+    "sounds": [
+      {
+        "name": "zombietactics:climber_1_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_2_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_3_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_4_cave",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "climber_cave_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:climber_1_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_2_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_3_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:climber_4_cave_far",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "suicide": {
+    "sounds": [
+      {
+        "name": "zombietactics:suicide_1",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_2",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_3",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_4",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "suicide_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:suicide_1_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_2_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_3_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_4_far",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "suicide_distant": {
+    "sounds": [
+      {
+        "name": "zombietactics:suicide_1_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_2_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_3_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_4_distant",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "suicide_muffled": {
+    "sounds": [
+      {
+        "name": "zombietactics:suicide_1_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_2_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_3_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_4_muffled",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "suicide_cave": {
+    "sounds": [
+      {
+        "name": "zombietactics:suicide_1_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_2_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_3_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_4_cave",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "suicide_cave_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:suicide_1_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_2_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_3_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_4_cave_far",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "combat": {
+    "sounds": [
+      {
+        "name": "zombietactics:combat_1",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_2",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_3",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_4",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "combat_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:combat_1_far",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_2_far",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_3_far",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_4_far",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "combat_distant": {
+    "sounds": [
+      {
+        "name": "zombietactics:combat_1_distant",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_2_distant",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_3_distant",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_4_distant",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "combat_muffled": {
+    "sounds": [
+      {
+        "name": "zombietactics:combat_1_muffled",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_2_muffled",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_3_muffled",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_4_muffled",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "combat_cave": {
+    "sounds": [
+      {
+        "name": "zombietactics:combat_1_cave",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_2_cave",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_3_cave",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_4_cave",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "combat_cave_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:combat_1_cave_far",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_2_cave_far",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_3_cave_far",
+        "attenuation_distance": 40
+      },
+      {
+        "name": "zombietactics:combat_4_cave_far",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "search": {
+    "sounds": [
+      {
+        "name": "zombietactics:search_1",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_2",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_3",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_4",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "search_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:search_1_far",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_2_far",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_3_far",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_4_far",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "search_distant": {
+    "sounds": [
+      {
+        "name": "zombietactics:search_1_distant",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_2_distant",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_3_distant",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_4_distant",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "search_muffled": {
+    "sounds": [
+      {
+        "name": "zombietactics:search_1_muffled",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_2_muffled",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_3_muffled",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_4_muffled",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "search_cave": {
+    "sounds": [
+      {
+        "name": "zombietactics:search_1_cave",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_2_cave",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_3_cave",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_4_cave",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "search_cave_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:search_1_cave_far",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_2_cave_far",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_3_cave_far",
+        "attenuation_distance": 20
+      },
+      {
+        "name": "zombietactics:search_4_cave_far",
+        "attenuation_distance": 20
+      }
+    ]
+  },
+  "suicide_charge": {
+    "sounds": [
+      {
+        "name": "zombietactics:suicide_charge_1",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_2",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_3",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_4",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "suicide_charge_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:suicide_charge_1_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_2_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_3_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_4_far",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "suicide_charge_distant": {
+    "sounds": [
+      {
+        "name": "zombietactics:suicide_charge_1_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_2_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_3_distant",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_4_distant",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "suicide_charge_muffled": {
+    "sounds": [
+      {
+        "name": "zombietactics:suicide_charge_1_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_2_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_3_muffled",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_4_muffled",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "suicide_charge_cave": {
+    "sounds": [
+      {
+        "name": "zombietactics:suicide_charge_1_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_2_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_3_cave",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_4_cave",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "suicide_charge_cave_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:suicide_charge_1_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_2_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_3_cave_far",
+        "attenuation_distance": 32
+      },
+      {
+        "name": "zombietactics:suicide_charge_4_cave_far",
+        "attenuation_distance": 32
+      }
+    ]
+  },
+  "bomber_fuse": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_fuse",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "bomber_fuse_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_fuse_far",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "bomber_fuse_distant": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_fuse_distant",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "bomber_fuse_muffled": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_fuse_muffled",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "bomber_fuse_cave": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_fuse_cave",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "bomber_fuse_cave_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_fuse_cave_far",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "bomber_throw": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_throw",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "bomber_throw_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_throw_far",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "bomber_throw_distant": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_throw_distant",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "bomber_throw_muffled": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_throw_muffled",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "bomber_throw_cave": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_throw_cave",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "bomber_throw_cave_far": {
+    "sounds": [
+      {
+        "name": "zombietactics:bomber_throw_cave_far",
+        "attenuation_distance": 24
+      }
+    ]
+  }
+}
