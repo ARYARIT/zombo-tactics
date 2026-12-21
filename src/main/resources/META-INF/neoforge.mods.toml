@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="zombietactics"
+version="1.0.0"
+displayName="Zombie Tactics"
+description='''Зомби действуют отрядами: собираются, выбирают тактику, заходят с флангов, окружают, отступают.'''
+
+[[mixins]]
+config="zombietactics.mixins.json"
+
+[[dependencies.zombietactics]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+# Simple Voice Chat необязателен: с ним зомби слышат голос игроков, без него просто не слышат.
+[[dependencies.zombietactics]]
+modId="voicechat"
+type="optional"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.zombietactics]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
